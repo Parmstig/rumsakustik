@@ -1,0 +1,19 @@
+# interface
+PySide6
+pyvista
+pyvistaqt
+pyqtgraph
+qtawesome
+# calculations
+numpy
+scipy
+numba
+pyroomacoustics
+pyfar
+pyrato
+# files and sound
+javaobj-py3
+soundfile
+sounddevice
+# tests
+pytest
